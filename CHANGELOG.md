@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+- Lycanites Mobs: creatures called to help a rider no longer wait for loading chunks either.
+- The log now tells when a part does not fit, even if only half of it does.
+- Another version of Lycanites Mobs with more searches no longer stops the game.
+
 ## 1.1.0
 
 First public release.

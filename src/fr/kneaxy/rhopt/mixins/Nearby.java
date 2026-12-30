@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public abstract class Nearby {
     @Redirect(method={"getNearbyEntities"},
         at=@At(value="INVOKE",target="Lnet/minecraft/world/World;func_175647_a(Ljava/lang/Class;Lnet/minecraft/util/math/AxisAlignedBB;Ljava/util/function/Predicate;)Ljava/util/List;"),
-        require=0,allow=1)
+        require=0)
     private <T extends Entity> List<T> rhopt$search(World world, Class<? extends T> cls, AxisAlignedBB box, Predicate<? super T> predicate) {
         return VisibleEntities.find(world,cls,box,predicate);
     }

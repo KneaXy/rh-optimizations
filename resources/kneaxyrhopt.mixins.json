@@ -4,5 +4,5 @@
   "package": "fr.kneaxy.rhopt.mixins",
   "plugin": "fr.kneaxy.rhopt.Compatibility",
   "compatibilityLevel": "JAVA_8",
-  "mixins": ["Lookup", "Nearby", "Targeting"]
+  "mixins": ["Lookup", "Nearby", "RiderHelp", "Targeting"]
 }

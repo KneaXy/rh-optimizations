@@ -6,9 +6,10 @@ $ErrorActionPreference = 'Stop'
 $RHSkillable = (Resolve-Path -LiteralPath $RHSkillable).Path
 Set-Location -LiteralPath $PSScriptRoot
 
-$name = 'RH-Optimizations-1.1.0-forge-1.16.5.jar'
+$name = 'RH-Optimizations-1.1.1-forge-1.16.5.jar'
 $forge = 'net\minecraftforge\forge\1.16.5-36.2.42\forge-1.16.5-36.2.42'
 $paths = @(
+    "$forge.jar"
     "$forge-client.jar"
     "$forge-universal.jar"
     'net\minecraft\client\1.16.5-20210115.111550\client-1.16.5-20210115.111550-srg.jar'
